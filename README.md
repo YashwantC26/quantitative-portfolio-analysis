@@ -71,7 +71,7 @@ quantitative-portfolio-analysis/
 ### Risk Metrics
 ![Metrics](metrics_comparison.png)
 
-*Results based on 10-year backtest (2014-2024) with monthly rebalancing*
+*Results based on 6-year backtest (2019-2025) with monthly rebalancing*
 
 ## Author
 
